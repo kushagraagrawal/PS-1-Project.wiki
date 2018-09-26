@@ -1,4 +1,4 @@
-# Welcome to the Fake Review Detection wiki!
+# Welcome to the PS-1-Project wiki!
 This wiki aims to concisely explain my project on studying Neural Networks and their application done during my tenure as a research intern at the Indira Gandhi Center for Atomic Research, Kalpakkam.
 
 # Motivation
